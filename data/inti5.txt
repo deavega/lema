@@ -1,0 +1,208 @@
+according|r menurut, sesuai (dengan)
+united|a bersatu, serikat
+involved|a terlibat, rumit
+supposed|a seharusnya, dianggap
+longer|r lebih lama (no longer: tidak lagi)
+unable|a tidak mampu
+scared|a takut, ketakutan
+annoyed|a kesal, jengkel
+terrified|a sangat ketakutan
+satisfying|a memuaskan
+dedicated|a berdedikasi, khusus
+rising|a meningkat, naik
+burning|a menyala, membara
+remaining|a tersisa
+surrounding|a sekitar
+qualified|a memenuhi syarat, berkualifikasi
+convinced|a yakin
+damaged|a rusak
+shocked|a terkejut
+impressed|a terkesan
+inspired|a terinspirasi, terilhami
+inspiring|a menginspirasi
+challenging|a menantang, sulit
+demanding|a menuntut, banyak tuntutan
+engaging|a memikat, menarik
+caring|a penuh perhatian
+celebrated|a termasyhur
+accepted|a diterima umum
+respected|a dihormati
+trusted|a tepercaya
+blessed|a diberkati
+certified|a bersertifikat
+longtime|a lama, sejak lama
+safely|r dengan selamat
+sadly|r sayangnya, dengan sedih
+happily|r dengan gembira
+freely|r dengan bebas
+sharply|r dengan tajam
+proudly|r dengan bangga
+importantly|r yang penting
+surprisingly|r secara mengejutkan
+reportedly|r menurut laporan
+locally|r secara lokal
+globally|r secara global
+nationally|r secara nasional
+internationally|r secara internasional
+internally|r secara internal
+historically|r secara historis
+independently|r secara mandiri
+temporarily|r untuk sementara
+dramatically|r secara dramatis
+efficiently|r secara efisien
+fundamentally|r pada dasarnya
+technically|r secara teknis
+emotionally|r secara emosional
+desperately|r dengan putus asa, mati-matian
+explicitly|r secara tegas
+formally|r secara resmi
+broadly|r secara luas
+extensively|r secara luas
+correctly|r dengan benar
+incorrectly|r dengan salah
+voluntarily|r secara sukarela
+routinely|r secara rutin
+indirectly|r secara tidak langsung
+negatively|r secara negatif
+positively|r secara positif
+statistically|r secara statistik
+visually|r secara visual
+socially|r secara sosial
+swiftly|r dengan cepat
+additionally|r selain itu
+leisurely|a santai, tidak terburu-buru
+thankfully|r untungnya
+lasting|a tahan lama, langgeng
+preferred|a disukai, utama
+restricted|a terbatas
+devoted|a setia, mengabdi
+stressed|a tertekan, stres
+motivated|a termotivasi
+smiling|a tersenyum
+pressing|a mendesak
+allied|a bersekutu
+valued|a dihargai
+divorced|a bercerai
+confusing|a membingungkan
+disappointing|a mengecewakan
+justified|a dibenarkan
+shining|a bersinar
+convincing|a meyakinkan
+prohibited|a dilarang
+appealing|a menarik
+damaging|a merusak
+troubled|a bermasalah, gelisah
+relaxing|a menenangkan
+outlined|a digariskan
+timely|a tepat waktu
+privileged|a istimewa, berprivilese
+disturbed|a terganggu
+rewarding|a bermanfaat, memuaskan
+systemic|a sistemik
+understandable|a dapat dimengerti
+owing|a terutang; x karena (owing to)
+unpaid|a tidak dibayar, belum dibayar
+flawed|a cacat, bercela
+incapable|a tidak mampu
+unarmed|a tidak bersenjata
+unpopular|a tidak populer
+predictable|a dapat diprediksi
+unpredictable|a tidak dapat diprediksi
+biased|a bias, berat sebelah
+biting|a menggigit, tajam (kritik)
+welcoming|a ramah menyambut
+polished|a mengilap, halus
+glowing|a bercahaya
+preceding|a sebelumnya
+recurring|a berulang
+daring|a berani
+deprived|a kekurangan, melarat
+helpless|a tidak berdaya
+intriguing|a menarik, membangkitkan rasa ingin tahu
+boiled|a rebus
+boiling|a mendidih
+grilled|a panggang
+baked|a dipanggang
+exaggerated|a dilebih-lebihkan
+exaggerate|v melebih-lebihkan
+skeptical|a skeptis, ragu
+sceptical|a skeptis, ragu
+astonishing|a mengherankan
+enduring|a abadi, bertahan lama
+needless|a tidak perlu
+insured|a diasuransikan
+aged|a tua, berumur
+protected|a terlindung
+inaccurate|a tidak akurat
+dishonest|a tidak jujur
+indefinite|a tidak tentu, tidak terbatas
+hesitant|a ragu-ragu
+unwilling|a tidak bersedia
+unattractive|a tidak menarik
+unsustainable|a tidak berkelanjutan
+versatile|a serbaguna
+adaptable|a mudah menyesuaikan diri
+freezing|a sangat dingin, membeku
+scorching|a sangat panas
+heartless|a tidak berperasaan
+spotless|a tanpa noda
+well-known|a terkenal
+old-fashioned|a kuno, ketinggalan zaman
+intended|a dimaksudkan
+well-being|n kesejahteraan
+downside|n sisi negatif
+proceeds|n hasil penjualan
+growing|a berkembang, tumbuh
+leading|a terkemuka, utama
+giggle|v tertawa cekikikan
+chuckle|v tertawa kecil
+mourning|n masa berkabung
+mourn|v berkabung
+magistrate|n hakim, pejabat kehakiman
+municipality|n kotamadya
+constituency|n daerah pemilihan
+broadband|n internet pita lebar
+haircut|n potong rambut, pangkas nilai (utang)
+songwriter|n penulis lagu
+footballer|n pemain sepak bola
+drummer|n penabuh drum
+preacher|n pengkhotbah
+trustee|n wali amanat
+turnout|n jumlah pemilih yang hadir
+squadron|n skuadron
+willow|n pohon dedalu
+prairie|n padang rumput
+popcorn|n berondong jagung
+supper|n makan malam ringan
+storyline|n alur cerita
+soundtrack|n musik latar film
+hydraulic|a hidrolik
+pixel|n piksel
+freelance|a lepas (pekerja)
+activism|n aktivisme
+brewery|n pabrik bir
+freezer|n lemari pembeku
+countdown|n hitung mundur
+timer|n pengatur waktu
+bacterial|a bakteri
+dimensional|a berdimensi
+borough|n wilayah kota
+homosexuality|n homoseksualitas
+bullying|n perundungan
+breeding|n pembiakan, perkembangbiakan
+smoking|n kebiasaan merokok
+twisted|a bengkok, terpelintir
+structured|a terstruktur
+sustained|a berkelanjutan, terus-menerus
+unpaid|a belum dibayar
+limiting|a membatasi
+touching|a mengharukan
+shocking|a mengejutkan
+worrying|a mengkhawatirkan
+inviting|a mengundang, menarik
+revealing|a mengungkapkan, terbuka
+insulting|a menghina
+exhausting|a melelahkan
+misunderstand|v salah paham
+misunderstanding|n kesalahpahaman
+android|n robot berwujud manusia

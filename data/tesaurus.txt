@@ -1,0 +1,307 @@
+good|a excellent,fine,great,decent,pleasant,beneficial/bad,poor
+bad|a poor,awful,terrible,dreadful,harmful,inferior/good
+great|a excellent,wonderful,superb,fantastic,remarkable/terrible,poor
+big|a large,huge,enormous,massive,substantial/small
+large|a big,huge,vast,substantial,extensive/small
+small|a little,tiny,minor,compact,modest/large,big
+happy|a glad,pleased,delighted,cheerful,joyful,content/sad,unhappy
+sad|a unhappy,upset,depressed,miserable,gloomy,sorrowful/happy
+angry|a furious,mad,annoyed,irritated,outraged/calm
+beautiful|a attractive,gorgeous,lovely,pretty,stunning/ugly
+ugly|a unattractive,hideous,unpleasant/beautiful
+important|a significant,crucial,vital,essential,major,critical/unimportant,trivial
+significant|a important,considerable,substantial,notable,meaningful/insignificant
+crucial|a vital,critical,essential,decisive,key/trivial
+essential|a necessary,vital,crucial,fundamental/unnecessary
+necessary|a required,essential,needed,vital/unnecessary
+easy|a simple,straightforward,effortless/difficult,hard
+difficult|a hard,tough,challenging,demanding,complicated/easy,simple
+hard|a difficult,tough,demanding;solid,firm/easy,soft
+simple|a easy,plain,straightforward,basic/complex,complicated
+complex|a complicated,intricate,elaborate,sophisticated/simple
+fast|a quick,rapid,swift,speedy/slow
+quick|a fast,rapid,swift,prompt/slow
+quickly|r rapidly,swiftly,fast,promptly,speedily/slowly
+slow|a gradual,sluggish,unhurried,leisurely/fast,quick
+slowly|r gradually,steadily,leisurely/quickly
+new|a recent,modern,fresh,novel,latest/old
+old|a ancient,aged,elderly,former,antique/new,young
+young|a youthful,juvenile,immature/old
+rich|a wealthy,affluent,prosperous/poor
+poor|a needy,impoverished,penniless;inadequate,inferior/rich
+strong|a powerful,sturdy,robust,solid,tough/weak
+weak|a feeble,fragile,frail,delicate/strong
+hot|a warm,boiling,burning,scorching/cold
+cold|a chilly,cool,freezing,icy,frosty/hot
+smart|a clever,intelligent,bright,brilliant/stupid
+intelligent|a clever,smart,bright,brilliant/stupid
+stupid|a foolish,dumb,silly,unintelligent/clever,smart
+brave|a courageous,fearless,bold,heroic/cowardly
+afraid|a scared,frightened,fearful,terrified/brave
+dangerous|a risky,hazardous,unsafe,harmful/safe
+safe|a secure,protected,harmless/dangerous
+clear|a obvious,plain,evident,apparent,transparent/unclear,vague
+obvious|a clear,evident,apparent,plain/obscure
+different|a distinct,dissimilar,diverse,various/same,similar
+similar|a alike,comparable,equivalent,related/different
+famous|a well-known,renowned,celebrated,notable/unknown
+common|a usual,widespread,general,frequent,ordinary/rare
+rare|a uncommon,unusual,scarce,infrequent/common
+strange|a odd,weird,unusual,peculiar,bizarre/normal
+interesting|a fascinating,engaging,intriguing,absorbing/boring
+boring|a dull,tedious,monotonous/interesting
+tired|a exhausted,weary,sleepy/energetic
+clean|a spotless,pure,tidy/dirty
+dirty|a filthy,messy,polluted,stained/clean
+quiet|a silent,calm,peaceful,still/noisy,loud
+loud|a noisy,deafening/quiet
+kind|a generous,gentle,considerate,caring/cruel,unkind
+cruel|a brutal,harsh,heartless,savage/kind
+polite|a courteous,respectful,civil/rude
+rude|a impolite,disrespectful,offensive/polite
+honest|a truthful,sincere,frank,trustworthy/dishonest
+lazy|a idle,inactive/hardworking,diligent
+correct|a right,accurate,exact,true/incorrect,wrong
+wrong|a incorrect,mistaken,false,inaccurate/right,correct
+right|a correct,accurate,proper,appropriate/wrong
+true|a real,genuine,accurate,factual/false
+false|a untrue,incorrect,fake,wrong/true
+real|a genuine,actual,authentic,true/fake
+enough|a sufficient,adequate,ample/insufficient
+appropriate|a suitable,proper,fitting,relevant/inappropriate
+effective|a efficient,successful,productive,useful/ineffective
+useful|a helpful,practical,valuable,beneficial/useless
+useless|a worthless,pointless,ineffective/useful
+expensive|a costly,dear,overpriced/cheap
+cheap|a inexpensive,affordable,economical/expensive
+stable|a steady,firm,constant,secure/unstable
+flexible|a adaptable,elastic,versatile/rigid
+strict|a rigid,stern,harsh,severe/lenient
+serious|a grave,severe,critical,solemn/trivial
+severe|a serious,harsh,intense,acute/mild
+huge|a enormous,gigantic,immense,massive,vast/tiny
+tiny|a small,minute,miniature/huge
+wide|a broad,extensive,vast/narrow
+narrow|a thin,slim,limited/wide
+main|a chief,principal,primary,major,key/minor
+various|a several,diverse,numerous,different
+entire|a whole,complete,full,total/partial
+final|a last,ultimate,concluding/first,initial
+current|a present,existing,contemporary/former,past
+recent|a new,latest,modern,fresh/old
+modern|a contemporary,current,recent,advanced/old-fashioned,ancient
+ancient|a old,antique,prehistoric/modern
+sustainable|a renewable,viable,lasting/unsustainable
+volatile|a unstable,unpredictable,changeable,turbulent/stable
+robust|a strong,sturdy,solid,resilient/weak,fragile
+resilient|a tough,strong,flexible,adaptable/fragile
+vulnerable|a exposed,susceptible,defenceless,weak/protected
+adequate|a sufficient,enough,satisfactory/inadequate
+abundant|a plentiful,ample,rich/scarce
+scarce|a rare,insufficient,limited/abundant
+accurate|a precise,exact,correct/inaccurate
+precise|a exact,accurate,specific/vague,imprecise
+vague|a unclear,ambiguous,indefinite/clear,precise
+reliable|a dependable,trustworthy,consistent/unreliable
+reluctant|a unwilling,hesitant/willing,eager
+eager|a keen,enthusiastic,impatient/reluctant
+increase|v rise,grow,expand,raise,boost;n growth,rise,gain/decrease,reduce
+decrease|v decline,fall,drop,reduce,diminish;n decline,drop,reduction/increase
+reduce|v decrease,lower,cut,lessen,diminish/increase
+rise|v increase,climb,grow,ascend;n increase,growth/fall,drop
+fall|v drop,decline,decrease,descend;n drop,decline/rise
+grow|v increase,expand,develop,rise/shrink
+decline|v decrease,drop,weaken;refuse,reject;n decrease,drop/rise,accept
+improve|v enhance,upgrade,refine,strengthen/worsen
+enhance|v improve,strengthen,boost,enrich/weaken
+begin|v start,commence,launch,initiate/end,finish
+start|v begin,commence,launch;n beginning/finish,end,stop
+end|v finish,conclude,terminate,stop;n conclusion,finish/begin,beginning
+finish|v complete,end,conclude/start,begin
+stop|v halt,cease,quit,discontinue/start,continue
+continue|v proceed,persist,carry on,resume/stop
+make|v create,produce,build,construct,manufacture/destroy
+create|v make,produce,generate,design,invent/destroy
+build|v construct,assemble,erect,develop/demolish,destroy
+destroy|v ruin,demolish,wreck,devastate/create,build
+get|v obtain,receive,acquire,gain/lose
+obtain|v get,acquire,gain,secure/lose
+acquire|v obtain,gain,buy,purchase/lose
+give|v provide,donate,offer,grant,present/take
+provide|v supply,give,offer,deliver/withhold
+take|v grab,seize,accept,carry/give
+receive|v get,accept,obtain/send,give
+send|v deliver,dispatch,transmit,mail/receive
+buy|v purchase,acquire/sell
+sell|v trade,market/buy
+show|v demonstrate,display,reveal,present,indicate/hide
+demonstrate|v show,prove,illustrate/disprove
+reveal|v disclose,expose,show,uncover/conceal,hide
+hide|v conceal,cover,mask/reveal,show
+say|v state,mention,declare,remark
+tell|v inform,notify,explain,reveal
+ask|v inquire,question,request/answer
+answer|v reply,respond;n reply,response,solution/ask,question
+explain|v clarify,describe,illustrate,interpret/confuse
+describe|v portray,depict,explain,outline
+think|v believe,consider,reckon,suppose
+believe|v think,trust,accept/doubt
+know|v understand,recognize,realize
+understand|v comprehend,grasp,realize/misunderstand
+see|v notice,observe,spot,witness
+look|v glance,stare,watch;n glance,appearance
+help|v assist,aid,support;n assistance,aid,support/hinder
+support|v back,assist,encourage,endorse;n help,backing,assistance/oppose
+oppose|v resist,object,challenge/support
+allow|v permit,let,enable,authorize/forbid,prevent
+permit|v allow,let,authorize/forbid
+prevent|v stop,avoid,block,avert/allow
+avoid|v evade,dodge,escape,prevent/face
+forbid|v ban,prohibit,bar/allow,permit
+need|v require,demand;n requirement,necessity
+require|v need,demand,involve
+want|v desire,wish,crave
+try|v attempt,endeavour,strive;n attempt,effort
+use|v employ,utilize,apply;n application,usage
+choose|v select,pick,opt,decide/reject
+change|v alter,modify,adjust,transform;n alteration,shift/keep
+modify|v change,alter,adjust,adapt
+keep|v retain,maintain,preserve,hold/lose
+maintain|v keep,preserve,sustain,uphold/neglect
+achieve|v accomplish,attain,reach,realize/fail
+succeed|v triumph,prosper,thrive/fail
+fail|v flop,collapse/succeed
+affect|v influence,impact,alter
+influence|v affect,shape,sway;n effect,impact,power
+cause|v produce,trigger,generate,bring about;n reason,source,origin/prevent
+mitigate|v reduce,lessen,ease,alleviate,moderate/aggravate
+assess|v evaluate,estimate,judge,appraise
+evaluate|v assess,judge,appraise,rate
+examine|v inspect,study,investigate,analyse/ignore
+analyze|v examine,study,investigate,evaluate
+estimate|v calculate,assess,approximate;n calculation,assessment
+predict|v forecast,foresee,anticipate,project
+implement|v execute,carry out,apply,enforce
+establish|v found,create,set up,institute/abolish
+eliminate|v remove,eradicate,abolish/include
+include|v contain,comprise,incorporate,involve/exclude
+combine|v merge,mix,unite,blend/separate
+separate|v divide,split,detach;a distinct,individual/combine,together
+connect|v link,join,attach/disconnect
+agree|v consent,concur,accept/disagree
+accept|v receive,agree,approve/reject,refuse
+reject|v refuse,decline,dismiss/accept
+refuse|v decline,reject,deny/accept
+love|v adore,cherish,like;n affection,passion/hate
+hate|v detest,loathe,despise;n hatred,hostility/love
+like|v enjoy,love,appreciate/dislike
+enjoy|v like,love,appreciate,relish/dislike
+walk|v stroll,stride,march,wander
+run|v sprint,race,dash,jog;manage,operate/walk
+speak|v talk,converse,communicate
+talk|v speak,chat,converse;n discussion,lecture
+laugh|v giggle,chuckle/cry
+cry|v weep,sob,shout/laugh
+eat|v consume,devour,dine
+work|v labour,function,operate;n job,labour,employment/rest
+rest|v relax,pause;n break,relaxation;remainder/work
+protect|v defend,guard,shield,safeguard/attack
+attack|v assault,raid,strike;n assault,raid/defend
+borrow|v take out/lend
+lend|v loan,advance/borrow
+invest|v put in,fund,finance/withdraw
+spend|v use up,pay out/save,earn
+save|v rescue,preserve;put aside,economize/waste,spend
+problem|n issue,difficulty,trouble,challenge/solution
+issue|n problem,matter,topic,question;v publish,release
+solution|n answer,remedy,resolution/problem
+idea|n thought,concept,notion,suggestion
+plan|n scheme,strategy,proposal;v arrange,organize,intend
+goal|n aim,objective,target,purpose
+purpose|n aim,goal,intention,objective
+result|n outcome,consequence,effect,product/cause
+effect|n result,consequence,impact,influence/cause
+advantage|n benefit,strength,asset,edge/disadvantage
+disadvantage|n drawback,weakness,downside/advantage
+benefit|n advantage,gain,profit;v help,profit/harm,drawback
+problematic|a troublesome,difficult/easy
+job|n work,occupation,employment,position
+money|n cash,funds,currency
+debt|n liability,obligation,loan/asset
+risk|n danger,hazard,threat;v endanger,gamble/safety
+danger|n risk,threat,peril,hazard/safety
+chance|n opportunity,possibility,probability
+opportunity|n chance,occasion,opening
+success|n achievement,triumph,victory/failure
+failure|n defeat,collapse,breakdown/success
+mistake|n error,fault,slip
+error|n mistake,fault,flaw
+part|n piece,portion,section,segment/whole
+type|n kind,sort,category,class
+way|n method,manner,means,route
+method|n approach,technique,procedure,way
+approach|n method,strategy,technique;v near
+evidence|n proof,data,confirmation
+opinion|n view,belief,judgment
+decision|n choice,judgment,resolution,conclusion/indecision
+policy|n strategy,plan,guideline,approach
+rule|n regulation,law,guideline;v govern,control
+growth|n expansion,increase,development,rise/decline
+development|n growth,progress,advance,evolution
+research|n study,investigation,inquiry,analysis;v investigate,study
+study|n research,investigation;v learn,examine,research
+deficit|n shortfall,shortage,gap/surplus
+surplus|n excess,glut/deficit,shortage
+revenue|n income,earnings,proceeds/expenditure
+expenditure|n spending,expense,outlay,cost/income,revenue
+income|n earnings,revenue,pay/expenditure
+profit|n gain,earnings,return/loss
+stability|n steadiness,balance,security/instability
+uncertainty|n doubt,unpredictability/certainty
+crisis|n emergency,disaster,catastrophe
+conflict|n dispute,clash,struggle,disagreement/harmony
+agreement|n deal,contract,accord,treaty/disagreement
+friend|n companion,mate,pal,buddy/enemy
+enemy|n opponent,foe,rival/friend
+child|n kid,youngster/adult
+house|n home,residence,dwelling
+journey|n trip,voyage,travel
+happiness|n joy,delight,pleasure,contentment/sadness
+anger|n fury,rage,annoyance/calm
+fear|n terror,dread,anxiety,panic;v dread/courage
+courage|n bravery,boldness/fear,cowardice
+ability|n skill,capability,talent,competence/inability
+knowledge|n understanding,wisdom,expertise/ignorance
+abandon|v leave,desert,give up,quit,discard/keep
+very|r extremely,highly,really,greatly/slightly
+often|r frequently,regularly,repeatedly/rarely
+rarely|r seldom,hardly,infrequently/often
+usually|r normally,generally,typically/rarely
+almost|r nearly,practically,virtually
+completely|r totally,entirely,fully,absolutely/partly
+suddenly|r abruptly,unexpectedly/gradually
+gradually|r slowly,steadily/suddenly
+finally|r eventually,ultimately,lastly/firstly
+also|r too,additionally,moreover
+however|r nevertheless,nonetheless,yet
+therefore|r thus,hence,consequently,accordingly
+approximately|r roughly,about,around/exactly
+exactly|r precisely/approximately,roughly
+clearly|r obviously,evidently,plainly/vaguely
+especially|r particularly,notably,specially
+maybe|r perhaps,possibly/certainly
+heavy|a weighty,hefty,dense/light
+light|a weightless;bright,pale;n brightness,illumination/heavy,dark
+dark|a dim,gloomy,shadowy/light,bright
+bright|a brilliant,shining,vivid;clever/dark,dull
+economic|a financial,commercial,monetary
+decide|v determine,settle,resolve,choose/hesitate
+discuss|v debate,talk about,consider
+argue|v debate,quarrel,dispute;claim/agree
+suggest|v propose,recommend,advise;imply
+develop|v expand,grow,evolve,advance
+encourage|v motivate,inspire,support,urge/discourage
+confirm|v verify,validate,prove/deny
+deny|v refuse,reject,contradict/admit
+admit|v confess,acknowledge,concede/deny
+emphasize|v stress,highlight,underline/downplay

@@ -1,0 +1,8 @@
+*.o
+*.elf
+*.prx
+EBOOT.PBP
+PARAM.SFO
+suara_*.dat
+__pycache__/
+*.zip

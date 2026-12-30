@@ -1,0 +1,1486 @@
+a|x sebuah, seorang, suatu
+an|x sebuah, seorang, suatu
+the|x itu, tersebut (penanda sesuatu yang sudah jelas)
+be|v adalah, ada, berada, menjadi
+in|x di, dalam, pada
+on|x di atas, pada; r menyala, terus
+at|x di, pada
+to|x ke, kepada, untuk
+of|x dari, tentang
+for|x untuk, bagi, selama; x karena
+from|x dari, sejak
+with|x dengan, bersama
+without|x tanpa
+by|x oleh, dengan, di dekat, paling lambat
+and|x dan
+or|x atau
+but|x tetapi, tapi, kecuali
+nor|x maupun, juga tidak
+so|r jadi, begitu, sangat; x sehingga, supaya
+if|x jika, kalau, apakah
+unless|x kecuali jika
+because|x karena, sebab
+since|x sejak; x karena
+although|x meskipun, walaupun
+though|x meskipun; r namun
+while|x sementara, sedangkan, selagi; n sebentar, beberapa saat
+whereas|x sedangkan, padahal
+whether|x apakah
+until|x sampai, hingga
+till|x sampai, hingga; v menggarap (tanah)
+than|x daripada
+as|x sebagai, seperti, karena, ketika
+that|x itu; x bahwa, yang
+this|x ini
+these|x ini (jamak)
+those|x itu (jamak)
+it|x itu, dia (benda/hewan)
+i|x saya, aku
+you|x kamu, Anda, kalian
+he|x dia (laki-laki)
+she|x dia (perempuan)
+we|x kami, kita
+they|x mereka
+me|x saya, aku (objek)
+him|x dia (laki-laki, objek)
+her|x dia (perempuan, objek); x miliknya (perempuan)
+us|x kami, kita (objek)
+them|x mereka (objek)
+my|x milik saya, -ku
+your|x milik kamu, milik Anda, -mu
+his|x miliknya (laki-laki)
+its|x miliknya (benda/hewan)
+our|x milik kami, milik kita
+their|x milik mereka
+mine|x milik saya; n tambang, ranjau; v menambang
+yours|x milik kamu, milik Anda
+hers|x miliknya (perempuan)
+ours|x milik kami, milik kita
+theirs|x milik mereka
+myself|x diri saya sendiri
+yourself|x dirimu sendiri, diri Anda sendiri
+himself|x dirinya sendiri (laki-laki)
+herself|x dirinya sendiri (perempuan)
+itself|x dirinya sendiri (benda/hewan)
+ourselves|x diri kami sendiri, diri kita sendiri
+themselves|x diri mereka sendiri
+who|x siapa; x yang (orang)
+whom|x siapa (objek); x yang (orang)
+whose|x milik siapa; x yang -nya
+which|x yang mana; x yang
+what|x apa
+whatever|x apa pun
+whoever|x siapa pun
+whichever|x yang mana pun
+when|r kapan; x ketika, saat
+whenever|x kapan pun, setiap kali
+where|r di mana, ke mana; x tempat
+wherever|x di mana pun, ke mana pun
+why|r mengapa, kenapa
+how|r bagaimana, betapa
+however|r namun, akan tetapi; r bagaimanapun
+not|r tidak, bukan
+no|x tidak, bukan, tidak ada; n penolakan
+all|x semua, seluruh; r sama sekali
+any|x apa pun, sembarang, sedikit pun
+some|x beberapa, sebagian, sejumlah
+every|x setiap, tiap-tiap
+each|x setiap, masing-masing
+both|x keduanya, kedua-duanya
+either|x salah satu (dari dua); r juga (tidak)
+neither|x bukan keduanya; r juga tidak
+such|x seperti itu, semacam itu, sedemikian
+another|x yang lain, satu lagi
+others|x yang lain, orang lain
+several|x beberapa
+few|a sedikit, beberapa
+many|a banyak
+much|r jauh, sangat; a banyak
+more|r lebih; a lebih banyak
+most|r paling; a kebanyakan, sebagian besar
+least|r paling sedikit, paling tidak; a terkecil
+none|x tidak satu pun, tidak ada
+something|x sesuatu
+anything|x apa pun, sesuatu
+everything|x semuanya, segala sesuatu
+nothing|x tidak ada apa-apa, tidak satu pun
+someone|x seseorang
+somebody|x seseorang
+anyone|x siapa pun
+anybody|x siapa pun
+everyone|x semua orang, setiap orang
+everybody|x semua orang, setiap orang
+nobody|x tidak seorang pun; n orang tak penting
+can|v dapat, bisa; n kaleng
+cannot|x tidak dapat, tidak bisa
+could|x bisa, dapat (lampau atau sopan)
+will|x akan; n kemauan, kehendak, surat wasiat
+would|x akan (lampau atau pengandaian), mau
+shall|x akan, hendaklah
+should|x seharusnya, sebaiknya
+may|x boleh, mungkin
+might|x mungkin; n kekuatan, kekuasaan
+must|x harus, pasti; n keharusan
+ought|x seharusnya, sepatutnya
+have|v mempunyai, memiliki; v telah, sudah (kata bantu)
+do|v melakukan, mengerjakan
+does|x melakukan (bentuk dia/it dari do)
+about|r kira-kira, sekitar; x tentang, mengenai
+above|x di atas, melebihi; r di atas
+across|x di seberang, melintasi
+after|x setelah, sesudah
+against|x melawan, menentang, bersandar pada
+along|x sepanjang; r bersama, terus
+alongside|x di samping, bersama
+among|x di antara (banyak)
+amongst|x di antara (banyak)
+around|x di sekitar, mengelilingi; r kira-kira
+before|x sebelum, di depan; r sebelumnya
+behind|x di belakang; r tertinggal
+below|x di bawah
+beneath|x di bawah
+beside|x di samping
+besides|x selain; r lagi pula
+between|x di antara (dua)
+beyond|x melampaui, di luar
+despite|x meskipun, terlepas dari
+down|r ke bawah, turun; a murung, tidak berfungsi
+during|x selama
+except|x kecuali
+inside|x di dalam; n bagian dalam
+into|x ke dalam, menjadi
+like|v menyukai, suka; x seperti, mirip
+near|a dekat; x di dekat
+off|r mati (tidak menyala), pergi; x dari, lepas dari
+onto|x ke atas
+out|r keluar, di luar
+outside|x di luar; n bagian luar
+over|x di atas, lebih dari; r selesai, berakhir
+past|n masa lalu; a lampau; x melewati
+per|x per, setiap
+through|x melalui, lewat, menembus
+throughout|x di seluruh, sepanjang
+toward|x menuju, ke arah, terhadap
+towards|x menuju, ke arah, terhadap
+under|x di bawah
+underneath|x di bawah
+up|r ke atas, naik; a bangun
+upon|x di atas, pada, setelah
+via|x lewat, melalui
+within|x di dalam, dalam waktu
+versus|x lawan, melawan
+regarding|x mengenai, tentang
+concerning|x mengenai, tentang
+one|x satu; x seseorang, orang
+two|x dua
+three|x tiga
+four|x empat
+five|x lima
+six|x enam
+seven|x tujuh
+eight|x delapan
+nine|x sembilan
+ten|x sepuluh
+eleven|x sebelas
+twelve|x dua belas
+twenty|x dua puluh
+thirty|x tiga puluh
+fifty|x lima puluh
+hundred|x ratus, seratus
+thousand|x ribu, seribu
+million|x juta, sejuta
+billion|x miliar
+trillion|x triliun
+dozen|n lusin
+first|a pertama; r pertama-tama, lebih dulu
+second|a kedua; n detik
+third|a ketiga; n sepertiga
+fourth|a keempat
+fifth|a kelima
+sixth|a keenam
+seventh|a ketujuh
+half|n setengah, separuh
+quarter|n seperempat, triwulan, kuartal
+once|r sekali, pernah; x begitu, setelah
+twice|r dua kali
+yes|x ya
+yeah|x ya (santai)
+hello|x halo
+hi|x hai
+hey|x hei
+okay|x baik, oke; a lumayan, tidak apa-apa
+please|x tolong, silakan; v menyenangkan
+thanks|x terima kasih; n ucapan terima kasih
+sorry|a menyesal, maaf
+welcome|v menyambut; a disambut baik; x selamat datang
+goodbye|x selamat tinggal
+bye|x dah, sampai jumpa
+time|n waktu, kali, masa
+get|v mendapat, memperoleh, menjadi
+new|a baru
+people|n orang-orang, rakyat, bangsa
+person|n orang, pribadi
+there|r di sana, di situ
+here|r di sini
+now|r sekarang
+then|r kemudian, lalu, saat itu
+also|r juga
+too|r juga; r terlalu
+other|a lain, lainnya
+good|a baik, bagus; n kebaikan, manfaat
+better|a lebih baik; r lebih baik
+best|a terbaik, paling baik
+well|r dengan baik; a sehat; n sumur
+bad|a buruk, jelek, jahat
+only|r hanya, cuma; a satu-satunya
+just|r hanya, baru saja, tepat; a adil
+even|r bahkan, pun; a rata, genap
+know|v tahu, mengetahui, mengenal
+see|v melihat, memahami, menemui
+look|v melihat, tampak; n pandangan, penampilan
+watch|v menonton, mengamati; n jam tangan
+make|v membuat, menjadikan; n merek
+think|v berpikir, mengira
+back|n punggung, bagian belakang; r kembali; v mendukung
+want|v ingin, mau
+go|v pergi, berjalan; n giliran
+come|v datang
+say|v berkata, mengatakan
+tell|v memberi tahu, menceritakan, membedakan
+speak|v berbicara
+talk|v berbicara, mengobrol; n pembicaraan, ceramah
+way|n cara, jalan, arah
+very|r sangat, sekali
+need|v membutuhkan, perlu; n kebutuhan
+really|r benar-benar, sungguh
+right|a benar, tepat, kanan; n hak
+left|a kiri; n sisi kiri
+wrong|a salah, keliru; n kesalahan
+work|v bekerja, berfungsi; n pekerjaan, karya
+year|n tahun
+month|n bulan
+week|n minggu, pekan
+day|n hari
+hour|n jam (60 menit)
+minute|n menit; a sangat kecil
+today|r hari ini
+tomorrow|r besok
+yesterday|r kemarin
+tonight|r malam ini
+morning|n pagi
+afternoon|n sore, siang
+evening|n malam, petang
+night|n malam
+still|r masih, tetap; a diam, tenang
+take|v mengambil, membawa, memerlukan (waktu)
+never|r tidak pernah
+always|r selalu
+often|r sering
+sometimes|r kadang-kadang
+usually|r biasanya
+ever|r pernah
+again|r lagi
+already|r sudah
+yet|r belum, sudah (dalam pertanyaan); x namun
+soon|r segera
+later|r nanti, kemudian
+late|a terlambat, larut; a mendiang
+early|a awal, dini; r lebih awal
+ago|r yang lalu
+life|n kehidupan, hidup, nyawa
+live|v hidup, tinggal; a langsung (siaran)
+world|n dunia
+earth|n bumi, tanah
+great|a hebat, besar, luar biasa
+last|a terakhir, lalu; v berlangsung, bertahan
+next|a berikutnya, mendatang
+love|n cinta; v mencintai, sangat menyukai
+hate|v membenci; n kebencian
+man|n laki-laki, pria, manusia
+woman|n perempuan, wanita
+child|n anak
+boy|n anak laki-laki
+girl|n anak perempuan, gadis
+guy|n cowok, orang (santai)
+baby|n bayi
+kid|n anak (santai); v bercanda
+home|n rumah, kampung halaman
+house|n rumah; v menampung
+long|a panjang, lama; v merindukan
+short|a pendek, singkat
+use|v menggunakan, memakai; n penggunaan, kegunaan
+used|a bekas; a terbiasa (used to)
+useful|a berguna, bermanfaat
+same|a sama
+different|a berbeda, lain
+difference|n perbedaan, selisih
+part|n bagian, peran; v berpisah
+state|n negara, negara bagian, keadaan; v menyatakan
+find|v menemukan, mendapati
+help|v membantu, menolong; n bantuan
+high|a tinggi
+low|a rendah
+little|a kecil, sedikit; r sedikit
+old|a tua, lama
+young|a muda
+own|a sendiri; v memiliki
+owner|n pemilik
+thing|n hal, benda, barang
+game|n permainan, pertandingan
+give|v memberi, memberikan
+place|n tempat; v menempatkan, meletakkan
+school|n sekolah
+end|n akhir, ujung; v mengakhiri, berakhir
+show|v menunjukkan, memperlihatkan; n pertunjukan, acara
+big|a besar
+small|a kecil
+large|a besar, luas
+feel|v merasa, merasakan
+feeling|n perasaan
+sure|a yakin, pasti
+team|n tim, regu
+family|n keluarga
+keep|v menyimpan, menjaga, terus
+put|v meletakkan, menaruh
+money|n uang
+free|a bebas, gratis; v membebaskan
+away|r pergi, jauh
+number|n angka, nomor, jumlah; v menomori
+city|n kota
+town|n kota kecil
+village|n desa
+lot|n banyak; n kaveling, undian
+name|n nama; v menamai, menyebutkan
+play|v bermain, memainkan; n sandiwara, permainan
+player|n pemain
+company|n perusahaan; n teman, kebersamaan
+let|v membiarkan, mengizinkan; v menyewakan
+real|a nyata, asli, sungguhan; a riil
+call|v memanggil, menelepon, menyebut; n panggilan
+set|v menetapkan, mengatur, memasang; n perangkat, himpunan
+god|n dewa, Tuhan
+government|n pemerintah, pemerintahan
+group|n kelompok, grup; v mengelompokkan
+public|a umum, publik; n masyarakat umum
+top|n puncak, bagian atas; a teratas
+business|n bisnis, usaha, urusan
+care|n perawatan, kepedulian; v peduli
+careful|a hati-hati, teliti
+carefully|r dengan hati-hati
+start|v memulai, mulai; n awal
+begin|v memulai, mulai
+beginning|n permulaan, awal
+system|n sistem
+case|n kasus, perkara, wadah
+change|v mengubah, berubah; n perubahan, uang kembalian
+enough|a cukup; r cukup
+full|a penuh, lengkap, kenyang
+point|n titik, poin, inti; v menunjuk
+read|v membaca
+write|v menulis
+writer|n penulis
+hard|a keras, sulit; r dengan giat
+easy|a mudah, gampang
+easily|r dengan mudah
+difficult|a sulit, sukar
+difficulty|n kesulitan
+mean|v berarti, bermaksud; a jahat, pelit; n rata-rata
+meaning|n arti, makna
+means|n sarana, cara, alat
+support|v mendukung, menopang; n dukungan
+supporter|n pendukung
+include|v termasuk, mencakup, menyertakan
+music|n musik
+power|n kekuasaan, kekuatan, daya, tenaga listrik
+powerful|a kuat, berkuasa
+stop|v berhenti, menghentikan; n perhentian
+water|n air; v menyiram
+base|n dasar, pangkalan; v mendasarkan
+believe|v percaya, meyakini
+belief|n kepercayaan, keyakinan
+head|n kepala; v memimpin, menuju
+national|a nasional; n warga negara
+white|a putih
+far|r jauh; a jauh
+job|n pekerjaan, tugas
+side|n sisi, pihak
+try|v mencoba, berusaha; n percobaan
+actually|r sebenarnya
+less|r kurang; a lebih sedikit
+line|n garis, baris, antrean; v berbaris
+order|n perintah, pesanan, urutan; v memerintahkan, memesan
+party|n pesta; n partai, pihak
+run|v berlari, menjalankan, mengelola; n lari
+service|n layanan, jasa, dinas; v menyervis
+country|n negara, negeri, pedesaan
+open|a terbuka, buka; v membuka
+close|v menutup; a dekat, akrab
+closed|a tertutup, tutup
+season|n musim; v membumbui
+thank|v berterima kasih
+general|a umum; n jenderal
+generally|r umumnya, pada umumnya
+unite|v bersatu, mempersatukan
+area|n daerah, area, bidang, luas
+black|a hitam
+follow|v mengikuti
+law|n hukum, undang-undang
+legal|a sah, legal, hukum
+together|r bersama, bersama-sama
+war|n perang
+whole|a seluruh, utuh; n keseluruhan
+car|n mobil
+face|n wajah, muka; v menghadapi
+kind|n jenis, macam; a baik hati
+maybe|r mungkin
+perhaps|r barangkali, mungkin
+president|n presiden, ketua
+story|n cerita, kisah
+course|n mata kuliah, kursus, arah, hidangan
+health|n kesehatan
+healthy|a sehat
+hope|v berharap; n harapan
+important|a penting
+importance|n pentingnya, arti penting
+news|n berita, kabar
+able|a mampu, sanggup
+ability|n kemampuan
+book|n buku; v memesan
+friend|n teman, sahabat
+friendly|a ramah, bersahabat
+information|n informasi, keterangan
+local|a lokal, setempat; n penduduk setempat
+social|a sosial
+society|n masyarakat, perkumpulan
+court|n pengadilan, lapangan (tenis, basket)
+fact|n fakta, kenyataan
+hand|n tangan; v menyerahkan
+level|n tingkat, level; a rata
+mind|n pikiran, akal; v keberatan
+single|a tunggal, satu, lajang
+become|v menjadi
+body|n tubuh, badan, lembaga
+control|v mengendalikan, mengontrol; n kendali
+death|n kematian
+die|v meninggal, mati; n dadu, cetakan
+dead|a mati, meninggal
+food|n makanan, pangan
+office|n kantor, jabatan
+officer|n petugas, perwira, pejabat
+official|a resmi; n pejabat
+pay|v membayar; n gaji, upah
+payment|n pembayaran
+problem|n masalah
+north|n utara
+south|n selatan
+east|n timur
+west|n barat
+northern|a utara
+southern|a selatan
+eastern|a timur
+western|a barat
+true|a benar, sejati
+truth|n kebenaran
+almost|r hampir
+nearly|r hampir
+history|n sejarah, riwayat
+historical|a historis, bersejarah
+lose|v kehilangan, kalah
+loss|n kehilangan, kerugian
+research|n penelitian, riset; v meneliti
+researcher|n peneliti
+room|n ruang, kamar
+university|n universitas
+win|v menang, memenangkan; n kemenangan
+winner|n pemenang
+matter|n hal, masalah, materi; v penting, berarti
+pretty|a cantik; r cukup, lumayan
+remember|v mengingat, ingat
+forget|v lupa, melupakan
+air|n udara; v menyiarkan
+bit|n sedikit, potongan kecil
+hit|v memukul, menabrak, mengenai; n lagu/film sukses
+nice|a menyenangkan, baik, bagus
+probably|r mungkin sekali, barangkali
+understand|v memahami, mengerti
+understanding|n pemahaman, pengertian
+class|n kelas, golongan
+idea|n ide, gagasan
+international|a internasional
+possible|a mungkin
+possibility|n kemungkinan
+possibly|r mungkin
+impossible|a mustahil, tidak mungkin
+cause|n penyebab, sebab; v menyebabkan
+due|a jatuh tempo, semestinya; x karena (due to)
+happen|v terjadi
+happy|a bahagia, senang
+happiness|n kebahagiaan
+sad|a sedih
+human|a manusiawi; n manusia
+humanity|n kemanusiaan, umat manusia
+member|n anggota
+membership|n keanggotaan
+move|v bergerak, pindah, memindahkan; n gerakan, langkah
+movement|n gerakan
+question|n pertanyaan; v mempertanyakan
+answer|n jawaban; v menjawab
+series|n seri, rangkaian
+wait|v menunggu
+ask|v bertanya, meminta
+community|n masyarakat, komunitas
+data|n data
+leave|v meninggalkan, berangkat; n cuti
+special|a khusus, istimewa
+especially|r terutama, khususnya
+specific|a spesifik, khusus, tertentu
+specifically|r secara khusus
+future|n masa depan; a mendatang
+light|n cahaya, lampu; a ringan, terang; v menyalakan
+police|n polisi
+stay|v tinggal, menginap; n masa tinggal
+age|n usia, umur, zaman; v menua
+buy|v membeli
+sell|v menjual
+seller|n penjual
+sale|n penjualan, obral
+deal|n kesepakatan, transaksi; v menangani, membagikan
+rather|r agak, lebih suka, melainkan
+reason|n alasan, sebab, akal; v bernalar
+reasonable|a masuk akal, wajar
+red|a merah
+report|n laporan; v melaporkan
+reporter|n wartawan, reporter
+turn|v berbalik, berputar, berubah; n giliran, belokan
+check|v memeriksa, mengecek; n pemeriksaan, cek
+development|n pembangunan, pengembangan, perkembangan
+develop|v mengembangkan, berkembang, membangun
+developer|n pengembang
+form|n bentuk, formulir; v membentuk
+former|a mantan, bekas, terdahulu
+further|r lebih jauh, lebih lanjut; a tambahan
+heart|n jantung, hati
+act|v bertindak, berakting; n tindakan, undang-undang, babak
+action|n tindakan, aksi
+active|a aktif, giat
+activity|n kegiatan, aktivitas
+actor|n aktor
+fire|n api, kebakaran; v memecat, menembakkan
+fun|n kesenangan; a menyenangkan
+funny|a lucu, aneh
+major|a besar, utama; n jurusan (kuliah), mayor
+majority|n mayoritas, sebagian besar
+minor|a kecil, minor; n anak di bawah umur
+minority|n minoritas
+medium|a sedang; n media, medium
+phone|n telepon; v menelepon
+telephone|n telepon
+art|n seni
+artist|n seniman
+building|n bangunan, gedung
+build|v membangun
+builder|n pembangun, tukang bangunan
+market|n pasar; v memasarkan
+marketing|n pemasaran
+non|x bukan, non-
+plan|n rencana; v merencanakan
+planning|n perencanaan
+political|a politik, politis
+politics|n politik
+politician|n politikus
+quite|r cukup, sungguh
+quiet|a tenang, sunyi
+available|a tersedia
+education|n pendidikan
+educational|a mendidik, edukatif
+final|a akhir, terakhir; n babak final
+finally|r akhirnya
+front|n bagian depan; a depan
+list|n daftar; v mendaftar
+ready|a siap
+son|n putra, anak laki-laki
+daughter|n putri, anak perempuan
+street|n jalan
+road|n jalan
+bring|v membawa
+college|n perguruan tinggi
+current|a saat ini, terkini; n arus
+currently|r saat ini
+currency|n mata uang
+example|n contoh
+experience|n pengalaman; v mengalami
+experienced|a berpengalaman
+hear|v mendengar
+listen|v mendengarkan
+meet|v bertemu, memenuhi
+meeting|n rapat, pertemuan
+program|n program, acara; v memprogram
+programme|n program, acara
+type|n jenis, tipe; v mengetik
+typical|a khas, lazim
+typically|r biasanya, lazimnya
+chance|n kesempatan, peluang, kebetulan
+father|n ayah, bapak
+mother|n ibu
+parent|n orang tua
+brother|n saudara laki-laki
+sister|n saudara perempuan
+husband|n suami
+wife|n istri
+uncle|n paman
+aunt|n bibi, tante
+cousin|n sepupu
+process|n proses; v memproses, mengolah
+song|n lagu
+sing|v menyanyi
+singer|n penyanyi
+study|v belajar, mempelajari; n studi, kajian
+student|n siswa, mahasiswa, pelajar
+word|n kata
+clear|a jelas, jernih; v membersihkan
+clearly|r dengan jelas
+self|n diri
+board|n papan, dewan; v naik (kendaraan)
+cost|n biaya; v berharga, menelan biaya
+cut|v memotong, memangkas; n potongan, luka sayat
+field|n lapangan, ladang, bidang
+hold|v memegang, mengadakan, menahan
+instead|r sebagai gantinya, malah
+main|a utama
+mainly|r terutama
+moment|n saat, momen
+seem|v tampak, tampaknya
+department|n departemen, bagian
+energy|n energi, tenaga
+fight|v berkelahi, berjuang, melawan; n perkelahian
+fine|a baik, halus; n denda; v mendenda
+force|n kekuatan, gaya, pasukan; v memaksa
+issue|n masalah, isu, edisi; v menerbitkan
+price|n harga; v memberi harga
+rest|n istirahat, sisanya; v beristirahat
+result|n hasil, akibat; v mengakibatkan
+space|n ruang, angkasa, jarak
+summer|n musim panas
+winter|n musim dingin
+spring|n musim semi, pegas, mata air
+autumn|n musim gugur
+term|n istilah, jangka waktu, masa jabatan
+beautiful|a indah, cantik
+beauty|n keindahan, kecantikan
+ugly|a jelek, buruk rupa
+date|n tanggal, kencan; v berkencan
+kill|v membunuh, mematikan
+killer|n pembunuh
+land|n tanah, daratan; v mendarat
+miss|v merindukan, melewatkan, meleset; n nona
+missing|a hilang
+project|n proyek; v memproyeksikan
+shoot|v menembak, memotret; n tunas
+site|n situs, lokasi
+strong|a kuat
+strongly|r dengan kuat, sangat
+strength|n kekuatan
+weak|a lemah
+weakness|n kelemahan
+account|n akun, rekening, laporan; v menjelaskan (account for)
+eye|n mata
+period|n periode, masa, haid
+position|n posisi, kedudukan, jabatan; v menempatkan
+record|n catatan, rekor, rekaman; v mencatat, merekam
+similar|a serupa, mirip
+similarly|r demikian pula
+total|a total, seluruh; n jumlah, total
+club|n klub, perkumpulan
+common|a umum, bersama, biasa
+commonly|r umumnya, lazimnya
+film|n film; v memfilmkan
+movie|n film
+lead|v memimpin, menuju; n keunggulan, timbel
+leader|n pemimpin
+leadership|n kepemimpinan
+likely|a mungkin, kemungkinan besar
+unlikely|a kecil kemungkinannya
+military|a militer; n militer
+perfect|a sempurna; v menyempurnakan
+perfectly|r dengan sempurna
+personal|a pribadi, personal
+personally|r secara pribadi
+personality|n kepribadian
+security|n keamanan; n surat berharga
+share|v berbagi, membagikan; n bagian, saham
+center|n pusat, tengah
+centre|n pusat, tengah
+county|n kabupaten, wilayah
+couple|n pasangan, sepasang
+industry|n industri
+industrial|a industri, industrial
+online|a daring, online
+private|a pribadi, swasta
+privacy|n privasi, kerahasiaan pribadi
+return|v kembali, mengembalikan; n pengembalian, imbal hasil
+sense|n indra, akal sehat, makna; v merasakan
+sensitive|a peka, sensitif
+star|n bintang; v membintangi
+test|n tes, ujian; v menguji
+view|n pandangan, pemandangan; v melihat, memandang
+break|v memecahkan, merusak, patah; n istirahat, jeda
+event|n peristiwa, acara
+middle|n tengah; a tengah
+present|a sekarang, hadir; n hadiah, masa kini; v menyajikan
+presence|n kehadiran
+presentation|n presentasi, penyajian
+training|n pelatihan
+train|n kereta api; v melatih, berlatih
+trainer|n pelatih
+wish|v berharap, ingin; n keinginan
+design|n desain, rancangan; v merancang
+designer|n perancang, desainer
+gold|n emas
+golden|a keemasan, emas
+silver|n perak
+guess|v menebak, menduga; n tebakan
+interest|n minat, kepentingan; n bunga (bank); v menarik minat
+interested|a tertarik, berminat
+interesting|a menarik
+king|n raja
+queen|n ratu
+learn|v belajar, mempelajari
+learning|n pembelajaran
+policy|n kebijakan; n polis (asuransi)
+add|v menambah, menambahkan
+addition|n penambahan, tambahan
+additional|a tambahan
+alone|a sendirian; r sendiri
+average|a rata-rata; n rata-rata
+bank|n bank; n tepi sungai
+certain|a yakin, pasti, tertentu
+certainly|r tentu saja, pasti
+church|n gereja
+mosque|n masjid
+hot|a panas, pedas
+cold|a dingin; n pilek, hawa dingin
+medical|a medis, kedokteran
+original|a asli, orisinal; n yang asli
+park|n taman; v memarkir
+performance|n kinerja, pertunjukan
+perform|v melakukan, tampil, berkinerja
+press|n pers; v menekan
+receive|v menerima
+role|n peran
+send|v mengirim
+worth|a bernilai, layak; n nilai
+bill|n tagihan, rancangan undang-undang, uang kertas
+cool|a sejuk, keren; v mendinginkan
+director|n direktur, sutradara
+exactly|r tepat, persis
+exact|a tepat, persis
+ground|n tanah, dasar, landasan
+provide|v menyediakan, memberikan
+relationship|n hubungan
+sound|n suara, bunyi; v terdengar; a sehat, masuk akal
+source|n sumber
+value|n nilai; v menghargai, menilai
+valuable|a berharga, bernilai
+evidence|n bukti
+evident|a jelas, nyata
+production|n produksi
+produce|v memproduksi, menghasilkan; n hasil bumi
+producer|n produsen, produser
+product|n produk, hasil
+productivity|n produktivitas
+rate|n tingkat, laju, tarif, suku (bunga); v menilai
+rating|n peringkat, penilaian
+round|a bulat, bundar; n putaran, babak
+save|v menyelamatkan, menabung, menyimpan
+saving|n penghematan, tabungan
+stand|v berdiri, tahan; n pendirian, kios
+stuff|n barang, bahan; v menjejalkan
+tax|n pajak; v memajaki
+amount|n jumlah; v berjumlah
+blue|a biru
+drive|v mengemudi, mendorong; n dorongan, perjalanan
+driver|n pengemudi, sopir, faktor pendorong
+eat|v makan, memakan
+fall|v jatuh, turun; n kejatuhan, musim gugur
+fast|a cepat; r dengan cepat; v berpuasa
+quick|a cepat
+quickly|r dengan cepat
+slow|a lambat; v memperlambat
+slowly|r perlahan-lahan
+federal|a federal
+green|a hijau
+league|n liga
+management|n manajemen, pengelolaan
+manage|v mengelola, berhasil (melakukan)
+manager|n manajer, pengelola
+match|n pertandingan, korek api, padanan; v cocok, menandingi
+model|n model, contoh; v memodelkan
+picture|n gambar, foto; v membayangkan
+size|n ukuran
+step|n langkah, anak tangga; v melangkah
+trust|n kepercayaan; v memercayai
+central|a pusat, sentral
+forward|r maju, ke depan; v meneruskan
+key|n kunci, tombol; a utama, kunci
+page|n halaman
+range|n kisaran, rentang, jajaran; v berkisar
+review|n ulasan, tinjauan; v meninjau, mengulas
+science|n ilmu, sains
+scientific|a ilmiah
+scientist|n ilmuwan
+trade|n perdagangan; v berdagang
+trader|n pedagang
+various|a berbagai, bermacam-macam
+variety|n ragam, keanekaragaman
+attention|n perhatian
+character|n karakter, watak, tokoh, huruf
+characteristic|n ciri, karakteristik; a khas
+chief|n kepala, pimpinan; a utama
+cup|n cangkir, piala
+football|n sepak bola
+natural|a alami, wajar
+nature|n alam, sifat
+property|n properti, harta, sifat
+quality|n kualitas, mutu, sifat
+style|n gaya, corak
+vote|n suara; v memberikan suara, memilih
+voter|n pemilih
+amazing|a menakjubkan, luar biasa
+blood|n darah
+complete|a lengkap, selesai; v menyelesaikan, melengkapi
+completely|r sepenuhnya, sama sekali
+dog|n anjing
+cat|n kucing
+economic|a ekonomi
+economics|n ilmu ekonomi
+economy|n ekonomi, perekonomian
+economist|n ekonom, ahli ekonomi
+hell|n neraka
+heaven|n surga
+involve|v melibatkan
+involvement|n keterlibatan
+language|n bahasa
+lord|n tuan, bangsawan
+oil|n minyak
+related|a terkait, berhubungan
+relate|v menghubungkan, berkaitan
+relation|n hubungan, relasi
+relative|a relatif; n kerabat, sanak saudara
+relatively|r relatif
+relevant|a relevan, terkait
+serious|a serius, parah
+seriously|r dengan serius
+stage|n tahap, panggung
+title|n judul, gelar
+article|n artikel, pasal, barang
+attack|n serangan; v menyerang
+born|a lahir, dilahirkan
+birth|n kelahiran
+birthday|n ulang tahun
+decide|v memutuskan
+decision|n keputusan
+enjoy|v menikmati
+entire|a seluruh, segenap
+entirely|r seluruhnya, sepenuhnya
+poor|a miskin, buruk, malang
+poverty|n kemiskinan
+rich|a kaya
+release|v melepaskan, merilis; n pelepasan, rilis
+situation|n situasi, keadaan
+technology|n teknologi
+technical|a teknis
+technique|n teknik
+website|n situs web
+choice|n pilihan
+choose|v memilih
+code|n kode, sandi
+consider|v mempertimbangkan, menganggap
+consideration|n pertimbangan
+considerable|a cukup besar, banyak
+continue|v melanjutkan, terus
+council|n dewan
+cover|v menutupi, meliput, mencakup; n penutup, sampul
+coverage|n cakupan, liputan
+door|n pintu
+election|n pemilihan, pemilu
+elect|v memilih (lewat pemilihan)
+financial|a keuangan, finansial
+finance|n keuangan; v membiayai
+foreign|a asing, luar negeri
+foreigner|n orang asing
+hair|n rambut
+increase|v meningkatkan, bertambah, naik; n kenaikan, peningkatan
+increasingly|r semakin, makin
+decrease|v menurunkan, berkurang; n penurunan
+pick|v memilih, memetik; n pilihan
+race|n balapan, ras; v berlomba
+racial|a rasial
+sign|n tanda, rambu; v menandatangani
+signature|n tanda tangan
+simple|a sederhana, mudah
+simply|r hanya, semata-mata
+staff|n staf, pegawai
+super|a hebat, luar biasa
+union|n serikat, persatuan
+walk|v berjalan kaki; n jalan-jalan
+bed|n tempat tidur, ranjang
+bedroom|n kamar tidur
+career|n karier
+crazy|a gila
+daily|a harian; r setiap hari
+figure|n angka, sosok, gambar; v memperkirakan
+hospital|n rumah sakit
+modern|a modern
+paper|n kertas, makalah, koran
+popular|a populer, terkenal
+popularity|n popularitas
+publish|v menerbitkan, memublikasikan
+publisher|n penerbit
+publication|n publikasi, terbitan
+safe|a aman; n brankas
+safety|n keselamatan, keamanan
+version|n versi
+voice|n suara; v menyuarakan
+army|n angkatan darat, tentara
+goal|n tujuan, gol
+huge|a sangat besar
+internet|n internet
+practice|n praktik, latihan; v berlatih
+practise|v berlatih, mempraktikkan
+practical|a praktis
+rule|n aturan, peraturan; v memerintah, memutuskan
+ruler|n penguasa, penggaris
+sea|n laut
+sir|n tuan, bapak (sapaan)
+success|n keberhasilan, kesuksesan
+successful|a berhasil, sukses
+successfully|r dengan sukses
+succeed|v berhasil, menggantikan
+access|n akses, jalan masuk; v mengakses
+create|v menciptakan, membuat
+creation|n penciptaan, kreasi
+creative|a kreatif
+deep|a dalam, mendalam
+deeply|r sangat, secara mendalam
+depth|n kedalaman
+mark|n tanda, nilai (ujian); v menandai
+offer|v menawarkan; n tawaran
+pass|v melewati, lulus, mengesahkan; n kartu izin, umpan
+professional|a profesional; n tenaga profesional
+profession|n profesi
+risk|n risiko; v mempertaruhkan
+sleep|v tidur; n tidur
+asleep|a tertidur
+wake|v bangun, membangunkan
+awake|a terjaga
+table|n meja, tabel
+ball|n bola, pesta dansa
+box|n kotak, kardus; v bertinju
+card|n kartu
+dark|a gelap; n kegelapan
+darkness|n kegelapan
+district|n distrik, kabupaten, kawasan
+minister|n menteri, pendeta
+ministry|n kementerian
+note|n catatan, nada, uang kertas; v mencatat, memperhatikan
+percent|n persen
+percentage|n persentase
+piece|n potong, bagian, buah
+recent|a baru-baru ini, terkini
+recently|r baru-baru ini
+lately|r akhir-akhir ini
+straight|a lurus; r langsung
+visit|v mengunjungi; n kunjungan
+visitor|n pengunjung, tamu
+wall|n dinding, tembok
+allow|v mengizinkan, memungkinkan
+culture|n budaya, kebudayaan
+cultural|a budaya, kultural
+fan|n penggemar, kipas
+growth|n pertumbuhan
+grow|v tumbuh, menanam, berkembang
+married|a menikah
+marry|v menikah, menikahi
+marriage|n pernikahan, perkawinan
+wedding|n pernikahan (pesta)
+divorce|n perceraian; v bercerai
+pain|n rasa sakit, nyeri
+painful|a menyakitkan
+respect|n rasa hormat, segi; v menghormati
+response|n tanggapan, respons
+respond|v menanggapi, merespons
+river|n sungai
+rock|n batu, musik rock; v mengguncang
+stone|n batu
+standard|n standar, baku; a standar
+album|n album
+century|n abad
+charge|n biaya, tuduhan, muatan; v menagih, menuduh, mengisi daya
+effect|n efek, pengaruh, dampak
+effective|a efektif, berlaku
+effectively|r secara efektif
+exception|n pengecualian
+limit|n batas; v membatasi
+limited|a terbatas
+network|n jaringan
+peace|n perdamaian, kedamaian
+peaceful|a damai, tenteram
+require|v memerlukan, mensyaratkan
+requirement|n persyaratan, kebutuhan
+spend|v membelanjakan, menghabiskan
+spending|n pengeluaran, belanja
+store|n toko, simpanan; v menyimpan
+shop|n toko; v berbelanja
+shopping|n belanja
+track|n jejak, jalur, lintasan; v melacak
+weight|n berat, bobot
+weigh|v menimbang, berbobot
+ahead|r di depan, lebih dulu
+association|n asosiasi, perkumpulan, kaitan
+associate|v mengaitkan, bergaul; n rekan
+beat|v mengalahkan, memukul; n irama, detak
+brown|a cokelat
+capital|n modal, ibu kota; a kapital
+capitalism|n kapitalisme
+committee|n komite, panitia
+conference|n konferensi
+double|a ganda, dua kali lipat; v menggandakan
+expect|v mengharapkan, memperkirakan
+expectation|n harapan, ekspektasi
+unexpected|a tak terduga
+gas|n gas, bensin
+island|n pulau
+normal|a normal, biasa
+normally|r biasanya
+population|n populasi, penduduk
+potential|a potensial; n potensi
+potentially|r berpotensi
+pressure|n tekanan; v menekan
+radio|n radio
+station|n stasiun, pos; v menempatkan
+text|n teks; v mengirim pesan teks
+treatment|n perawatan, pengobatan, perlakuan
+treat|v memperlakukan, merawat, mentraktir; n traktiran
+campaign|n kampanye; v berkampanye
+content|n isi, konten; a puas
+credit|n kredit, pujian; v mengkreditkan
+creditor|n kreditur, pemberi pinjaman
+cross|v menyeberang, melintasi; n salib, silang
+describe|v menggambarkan, menjelaskan
+description|n deskripsi, gambaran
+female|a perempuan, betina; n perempuan
+male|a laki-laki, jantan; n laki-laki
+focus|n fokus; v memusatkan perhatian
+ice|n es
+individual|n individu, perorangan; a individual
+join|v bergabung, menggabungkan
+joint|a bersama, gabungan; n sendi, sambungan
+message|n pesan
+mile|n mil
+particular|a tertentu, khusus
+particularly|r khususnya, terutama
+previous|a sebelumnya, terdahulu
+previously|r sebelumnya
+region|n wilayah, daerah, kawasan
+regional|a regional, daerah
+section|n bagian, seksi
+sort|n jenis, macam; v menyortir, mengurutkan
+speed|n kecepatan; v mempercepat
+travel|v bepergian; n perjalanan
+trip|n perjalanan; v tersandung
+journey|n perjalanan
+tour|n tur, wisata; v berkeliling
+tourism|n pariwisata
+tourist|n wisatawan, turis
+contact|n kontak, hubungan; v menghubungi
+drop|v menjatuhkan, turun; n tetes, penurunan
+fair|a adil, cukup; n pekan raya
+fairly|r cukup, dengan adil
+unfair|a tidak adil
+foot|n kaki
+link|n tautan, hubungan; v menghubungkan
+positive|a positif
+negative|a negatif
+absolute|a mutlak, absolut
+absolutely|r benar-benar, tentu saja
+condition|n kondisi, syarat
+extra|a ekstra, tambahan
+immediate|a segera, langsung
+immediately|r segera, seketika
+significant|a signifikan, penting, berarti
+significantly|r secara signifikan
+significance|n arti penting, signifikansi
+agree|v setuju, sepakat
+agreement|n perjanjian, persetujuan, kesepakatan
+disagree|v tidak setuju
+clean|a bersih; v membersihkan
+dirty|a kotor
+dirt|n kotoran, tanah
+computer|n komputer
+construction|n konstruksi, pembangunan
+construct|v membangun, menyusun
+episode|n episode
+favorite|a favorit, kesukaan
+favourite|a favorit, kesukaan
+favor|n bantuan, dukungan; v lebih menyukai
+favour|n bantuan, dukungan; v lebih menyukai
+income|n pendapatan, penghasilan
+justice|n keadilan, hakim agung
+photo|n foto
+photograph|n foto; v memotret
+photographer|n fotografer
+photography|n fotografi
+scene|n adegan, tempat kejadian, pemandangan
+statement|n pernyataan, laporan
+sun|n matahari
+moon|n bulan
+sky|n langit
+announce|v mengumumkan
+announcement|n pengumuman
+coach|n pelatih, bus; v melatih
+collection|n koleksi, pengumpulan
+collect|v mengumpulkan, menagih
+collective|a kolektif, bersama
+definitely|r pasti, tentu
+define|v mendefinisikan, menentukan
+definition|n definisi
+gun|n senjata api, pistol
+weapon|n senjata
+heavy|a berat, lebat (hujan)
+heavily|r dengan berat, sangat
+knowledge|n pengetahuan
+search|v mencari, menggeledah; n pencarian
+subject|n subjek, mata pelajaran, pokok; a tunduk, terkena
+wide|a lebar, luas
+widely|r secara luas
+width|n lebar
+author|n pengarang, penulis
+claim|v mengeklaim, menuntut; n klaim, tuntutan
+dad|n ayah, papa
+mom|n ibu, mama
+fear|n ketakutan, rasa takut; v takut
+afraid|a takut
+fit|v cocok, pas; a bugar, layak
+fitness|n kebugaran, kecocokan
+global|a global, sedunia
+hotel|n hotel
+judge|n hakim, juri; v menilai, mengadili
+judgment|n penilaian, putusan
+lady|n wanita, nyonya
+gentleman|n tuan, pria terhormat
+letter|n surat, huruf
+material|n bahan, materi; a penting, kebendaan
+opportunity|n kesempatan, peluang
+plus|x tambah, ditambah; n kelebihan
+regular|a teratur, biasa, tetap
+regularly|r secara teratur
+secretary|n sekretaris, menteri
+unit|n unit, satuan
+worker|n pekerja, buruh
+annual|a tahunan
+annually|r setiap tahun
+anymore|r lagi (tidak ... lagi)
+bar|n batang, bar, palang; v melarang
+battle|n pertempuran; v bertempur
+brain|n otak
+contract|n kontrak, perjanjian; v menyusut, mengontrak
+degree|n derajat, gelar, tingkat
+feature|n fitur, ciri; v menampilkan
+floor|n lantai, tingkat
+hurt|v menyakiti, melukai, sakit; a terluka
+image|n gambar, citra
+insurance|n asuransi
+opening|n pembukaan, lowongan, celah
+opinion|n pendapat, opini
+physical|a fisik, jasmani
+physically|r secara fisik
+reach|v mencapai, meraih; n jangkauan
+sport|n olahraga
+stupid|a bodoh
+administration|n administrasi, pemerintahan
+administrative|a administratif
+approach|n pendekatan; v mendekati
+cancer|n kanker
+civil|a sipil, perdata, sopan
+civilian|n warga sipil
+dance|n tari; v menari
+dancer|n penari
+defense|n pertahanan, pembelaan
+defence|n pertahanan, pembelaan
+defend|v membela, mempertahankan
+direction|n arah, petunjuk
+direct|a langsung; v mengarahkan
+directly|r secara langsung
+independent|a mandiri, merdeka, independen
+independence|n kemerdekaan, kemandirian
+master|n tuan, ahli, majikan; v menguasai
+ship|n kapal; v mengirim
+shipping|n pengiriman, pelayaran
+boat|n perahu
+stock|n saham, persediaan; v menyediakan
+weekend|n akhir pekan
+wonder|v bertanya-tanya, heran; n keajaiban
+wonderful|a indah sekali, luar biasa
+awesome|a hebat, mengagumkan
+awful|a mengerikan, sangat buruk
+band|n grup musik, pita
+beach|n pantai
+coast|n pantai, pesisir
+cash|n uang tunai; v menguangkan
+commercial|a komersial, niaga; n iklan
+compare|v membandingkan
+comparison|n perbandingan
+effort|n usaha, upaya
+imagine|v membayangkan
+imagination|n imajinasi, daya khayal
+impact|n dampak, benturan; v berdampak
+lack|n kekurangan, ketiadaan; v kekurangan
+latest|a terbaru, terkini
+multiple|a banyak, berganda; n kelipatan
+operation|n operasi, pengoperasian
+operate|v mengoperasikan, beroperasi
+operator|n operator
+organization|n organisasi
+organisation|n organisasi
+organize|v mengatur, mengorganisasi
+protect|v melindungi
+protection|n perlindungan
+secret|n rahasia; a rahasia
+senior|a senior, lebih tua
+wear|v memakai, mengenakan; n keausan
+address|n alamat, pidato; v menangani, menyapa
+analysis|n analisis
+analyst|n analis
+analyze|v menganalisis
+analyse|v menganalisis
+anyway|r bagaimanapun, omong-omong
+color|n warna; v mewarnai
+colour|n warna; v mewarnai
+commission|n komisi; v menugaskan
+commissioner|n komisaris
+competition|n kompetisi, persaingan
+compete|v bersaing, berkompetisi
+competitive|a kompetitif, bersaing
+competitor|n pesaing
+detail|n rincian, detail; v merinci
+dream|n mimpi, impian; v bermimpi
+finish|v menyelesaikan, selesai; n akhir
+grand|a megah, agung
+literally|r secara harfiah
+luck|n keberuntungan, nasib
+lucky|a beruntung
+unfortunately|r sayangnya
+necessary|a perlu, diperlukan
+necessarily|r tentu, niscaya
+necessity|n kebutuhan, keharusan
+patient|n pasien; a sabar
+patience|n kesabaran
+resource|n sumber daya
+skin|n kulit
+suppose|v menganggap, mengira
+sweet|a manis; n permen
+thus|r dengan demikian
+touch|v menyentuh; n sentuhan
+catch|v menangkap; n tangkapan
+congress|n kongres
+damage|n kerusakan; v merusak
+disease|n penyakit
+illness|n penyakit
+doctor|n dokter, doktor
+nurse|n perawat; v merawat, menyusui
+doubt|n keraguan; v meragukan
+drink|v minum; n minuman
+drunk|a mabuk; n pemabuk
+establish|v mendirikan, menetapkan
+establishment|n pendirian, lembaga
+fish|n ikan; v memancing
+fisherman|n nelayan
+glad|a senang, gembira
+machine|n mesin
+notice|v memperhatikan, menyadari; n pemberitahuan
+overall|a keseluruhan; r secara keseluruhan
+professor|n profesor, guru besar
+sit|v duduk
+seat|n kursi, tempat duduk
+basic|a dasar, mendasar
+basically|r pada dasarnya
+basis|n dasar, basis
+captain|n kapten, nakhoda
+carry|v membawa, mengangkut
+crime|n kejahatan
+criminal|n penjahat; a pidana, kriminal
+explain|v menjelaskan
+explanation|n penjelasan
+fully|r sepenuhnya
+highly|r sangat
+plant|n tanaman, pabrik; v menanam
+reality|n kenyataan, realitas
+realistic|a realistis
+spot|n titik, noda, tempat; v melihat, mengenali
+advice|n nasihat, saran
+advise|v menasihati, menyarankan
+adviser|n penasihat
+award|n penghargaan; v menganugerahkan
+block|n blok, balok; v memblokir, menghalangi
+broken|a rusak, patah
+challenge|n tantangan; v menantang
+comment|n komentar; v mengomentari
+equipment|n peralatan
+eventually|r akhirnya, pada akhirnya
+holy|a suci, kudus
+nation|n bangsa, negara
+nationality|n kewarganegaraan, kebangsaan
+otherwise|r kalau tidak, selain itu
+primary|a utama, primer
+primarily|r terutama
+purpose|n tujuan, maksud
+responsible|a bertanggung jawab
+responsibility|n tanggung jawab
+sick|a sakit, mual
+ill|a sakit
+teacher|n guru
+teach|v mengajar
+teaching|n pengajaran, ajaran
+theory|n teori
+theoretical|a teoretis
+agency|n badan, lembaga, agensi
+agent|n agen, perantara
+avoid|v menghindari
+camera|n kamera
+cell|n sel
+drug|n obat, narkoba
+environment|n lingkungan
+environmental|a lingkungan
+executive|n eksekutif; a eksekutif
+hall|n aula, lorong
+mass|n massa, sejumlah besar; a massal
+mission|n misi
+status|n status, kedudukan
+therefore|r oleh karena itu, maka
+trial|n persidangan, uji coba
+truly|r sungguh-sungguh
+weather|n cuaca
+climate|n iklim
+application|n aplikasi, permohonan, penerapan
+apply|v menerapkan, melamar, berlaku
+applicant|n pelamar, pemohon
+coffee|n kopi
+tea|n teh
+complex|a rumit, kompleks; n kompleks
+complexity|n kerumitan, kompleksitas
+division|n divisi, pembagian
+divide|v membagi, memisahkan
+flight|n penerbangan
+fly|v terbang; n lalat
+freedom|n kebebasan
+heat|n panas; v memanaskan
+interview|n wawancara; v mewawancarai
+library|n perpustakaan
+locate|v menemukan letak, menempatkan
+location|n lokasi
+murder|n pembunuhan; v membunuh
+accept|v menerima
+acceptable|a dapat diterima
+actual|a sebenarnya, aktual
+appear|v muncul, tampak
+appearance|n penampilan, kemunculan
+disappear|v menghilang
+attempt|n upaya, percobaan; v mencoba
+channel|n saluran, selat; v menyalurkan
+distance|n jarak
+distant|a jauh
+exchange|n pertukaran, bursa; v menukar
+fat|a gemuk; n lemak
+finding|n temuan
+glass|n kaca, gelas
+glasses|n kacamata
+mobile|a bergerak, seluler; n ponsel
+prior|a sebelumnya, terdahulu
+priority|n prioritas
+religious|a keagamaan, religius
+religion|n agama
+ride|v menunggang, naik; n tumpangan
+royal|a kerajaan
+screen|n layar; v menyaring
+serve|v melayani, menyajikan, bertugas
+species|n spesies, jenis
+speech|n pidato, ucapan
+traffic|n lalu lintas
+tree|n pohon
+airport|n bandara
+animal|n hewan, binatang
+benefit|n manfaat, tunjangan; v bermanfaat
+beneficial|a bermanfaat
+bottom|n dasar, bagian bawah
+demand|n permintaan, tuntutan; v menuntut
+supply|n pasokan, persediaan, penawaran; v memasok
+engine|n mesin
+engineer|n insinyur; v merekayasa
+engineering|n teknik, rekayasa
+famous|a terkenal
+investment|n investasi, penanaman modal
+invest|v berinvestasi, menanamkan modal
+investor|n investor, penanam modal
+lie|v berbohong; v berbaring, terletak; n kebohongan
+partner|n mitra, pasangan
+partnership|n kemitraan
+raise|v menaikkan, mengangkat, membesarkan; n kenaikan gaji
+solution|n solusi, larutan
+solve|v memecahkan, menyelesaikan
+square|n persegi, alun-alun, kuadrat
+structure|n struktur, susunan
+structural|a struktural
+traditional|a tradisional
+tradition|n tradisi
+wind|n angin; v memutar, melilit
+window|n jendela
+worry|v khawatir, mencemaskan; n kekhawatiran
+worried|a khawatir
+brand|n merek; v mencap
+bus|n bus
+count|v menghitung; n hitungan
+critical|a kritis, sangat penting
+critic|n kritikus, pengkritik
+criticism|n kritik
+criticize|v mengkritik
+digital|a digital
+fresh|a segar, baru
+lake|n danau
+mental|a mental, kejiwaan
+mentally|r secara mental
+mention|v menyebutkan; n penyebutan
+mostly|r sebagian besar, kebanyakan
+mouth|n mulut, muara
+realize|v menyadari, mewujudkan
+realise|v menyadari, mewujudkan
+remain|v tetap, tersisa
+scale|n skala, timbangan, sisik
+score|n skor, nilai; v mencetak (gol/angka)
+separate|a terpisah; v memisahkan
+smart|a pintar, cerdas
+clever|a pandai, cerdik
+intelligent|a cerdas
+intelligence|n kecerdasan, intelijen
+surface|n permukaan; v muncul
+throw|v melempar
+totally|r sama sekali, benar-benar
+budget|n anggaran; v menganggarkan
+click|v mengeklik; n klik
+estate|n tanah luas, harta warisan
+fail|v gagal
+failure|n kegagalan
+faith|n iman, keyakinan
+fashion|n mode, cara
+fund|n dana; v mendanai
+funding|n pendanaan
+generation|n generasi, pembangkitan
+generate|v menghasilkan, membangkitkan
+hearing|n pendengaran, sidang
+hill|n bukit
+mountain|n gunung
+metal|n logam
+profile|n profil
+pull|v menarik; n tarikan
+push|v mendorong; n dorongan
+rise|v naik, terbit, meningkat; n kenaikan
+target|n sasaran, target; v menyasar
